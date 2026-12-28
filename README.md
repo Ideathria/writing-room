@@ -1,28 +1,64 @@
-# 寫作室 Writing Room
+# Writing Room｜寫作室
 
-繁體中文、桌面與手機版面皆可使用的本機長篇創作工具。這是獨立的通用版本，沒有內建任何私人小說、人物設定、備註、帳號或線上服務憑證。
+**A revision-first writing workspace for long-form fiction.**
 
-## 啟動（Windows、macOS、Linux）
+專為長篇創作者打造的私人寫作工作台：在同一個地方寫作、整理設定、與 AI 討論、逐段審稿，再由作者決定什麼才成為正文。
 
-1. 安裝 Node.js 22.13 或更新版本（建議 Node.js 24 LTS）。
-2. 下載 writing-room-source.zip、解壓縮，在資料夾內執行 `npm start`。
-3. 開啟 http://127.0.0.1:8787，新增一本作品，開始寫作。
+[English guide](GUIDE.en.md) · [繁體中文](GUIDE.zh-TW.md) · [简体中文](GUIDE.zh-CN.md) · [日本語](GUIDE.ja.md) · [한국어](GUIDE.ko.md) · [Español](GUIDE.es.md) · [Français](GUIDE.fr.md) · [Português](GUIDE.pt.md) · [Русский](GUIDE.ru.md) · [हिन्दी](GUIDE.hi.md) · [বাংলা](GUIDE.bn.md) · [العربية](GUIDE.ar.md) · [اردو](GUIDE.ur.md) · [Bahasa Indonesia](GUIDE.id.md)
 
-資料庫會在 `data/writing-room.sqlite` 建立。備份請先正常關閉程式，再複製整個 data 資料夾。不要公開私人資料庫。此版只監聽本機迴路（127.0.0.1），沒有跨裝置同步、公共登入或內建 AI API；不要將本機服務轉發到網際網路。
+## Screenshots｜實際操作畫面
 
-## 功能
+All screenshots use fictional demonstration works. 所有畫面均使用虛構範例。
 
-- 作品管理：新增及切換多部作品，正文、人物／世界觀／伏筆／待修改筆記、段落標註、舊版本與修訂狀態各自保存。
-- 工作稿、統一閱讀、章節收合、段落編號、搜尋、字體與十二款配色。
-- 最新更新段落快捷鍵、手動更新、背景儲存、儲存狀態、讀取位置保留、版本衝突防護、TXT 匯出。
-- 待確認候選、逐段確認及備註；沒有內建 AI 自動續寫服務。可自行連接受信任的本機工具，或手動處理待修筆記。
+![Works dashboard](01-works.png)
+![Numbered manuscript and review](02-writing.png)
+![Independent work notes](03-notes.png)
+![English writing interface](04-english.png)
 
-## 測試
+## What makes it different｜為什麼要做寫作室？
 
-`npm test` 會建置並執行本機資料隔離測試。使用測試資料，不接觸正式作品。
+An author wanted to stay immersed in a novel, not keep copying text into AI chats or checking which version was current. Writing Room grew out of that actual editing workflow: read the newest draft in context, point to a paragraph, discuss the change, and approve it only when it is right.
 
-## 進階：本機審稿介面
+- **Many works, separate worlds.** Each project has its own draft, notes, annotations, review candidates and saved versions.
+- **Review without breaking the story.** Read the revised text continuously; expand older wording only when you need to compare it. Pending chapter indicators and individual confirmations help you find unfinished revisions.
+- **Navigate precisely.** Chapter and paragraph numbers, search, chapter folding, latest-update jump, and reading-position preservation.
+- **International UI.** 14 language choices, including right-to-left Arabic and Urdu. Some less common advanced dynamic messages still fall back to English. Chapter headings recognize common numbered formats across languages. Language changes never translate or modify your manuscript.
+- **Keep control.** Author approval, conflict protection, backup snapshots and TXT export. Twelve appearance themes and adjustable reading typography.
 
-可選擇以環境變數 `WRITING_ROOM_REVIEW_TOKEN` 設定自己的高強度審稿用憑證，再由自行設定的本機審稿工具按作品路徑讀取或提交候選。不得將憑證提交 GitHub 或傳到未授權服務。未設定時相關介面拒絕存取。這個版本沒有私人 Dot／Slack 通知串接。
+## The real author–AI workflow｜作者與 AI 如何共同修稿
 
-公開原始碼不代表作品內容或使用者資料被公開。此儲存庫目前未指明授權條款，請勿自行推定可商用或再發佈的權利。
+The following example is fictional. It demonstrates a workflow used with a privately connected assistant; the public app does **not** include Dot, an AI subscription, speech recognition or a hosted AI backend.
+
+1. Open a work, jump to the latest update and read the revised chapter as one continuous story.
+2. Tell your assistant (by voice in your assistant app or in writing): “Chapter 3, paragraph 12: the captain has only known this child for one day. Make the reaction more restrained.” Paragraph numbers identify the spot, not an instruction to rewrite the whole chapter.
+3. Use **AI 續寫 / Continue with AI** to save a continuation request locally. It does not send the request automatically. The assistant drafts only the requested edit. With a trusted local integration, it can submit a review candidate; without one, copy its suggested text into the work and use notes to keep track of changes. An assistant cannot automatically access this app just because you are chatting with it.
+4. Read the revised paragraph in context; expand old wording if needed. Leave specific notes beside text that still needs work.
+5. For review candidates, click the check mark on the paragraphs you accept. Unapproved suggestions stay pending; a saved version helps preserve earlier text. Wait for the saving status before closing.
+6. Return to the latest update later. Switch works whenever needed; their notes and versions remain separate.
+
+**The author stays in control of the final manuscript.** No automatic AI-generated prose becomes final merely because an assistant produced it.
+
+## Windows quick setup｜Windows 快速安裝
+
+- Download [Windows online setup](writing-room-windows-setup-online.zip), extract it and double-click the setup script. If a compatible Node.js runtime is missing, it will ask before downloading the verified official runtime.
+- The [offline Windows x64 package](https://github.com/yszwf69rmc-blip/writing-room/releases) is intended to include the official runtime, without separate Node installation.
+- The setup scripts and package/backend smoke tests have passed; native Windows installation acceptance is still pending. This is a ZIP-based setup, not a signed EXE or MSI. No administrative privileges or automatic system startup are intended.
+
+安裝包可雙擊啟動安裝，不必另外手動下載 Node；離線 x64 版內含官方執行環境。已通過打包與本機後端測試，Windows 原生安裝流程仍待實機驗收。
+
+## Get started｜手動啟動（各作業系統）
+
+1. Install [Node.js](https://nodejs.org/) 22.13 or newer (24 LTS recommended).
+2. Download [writing-room-source.zip](writing-room-source.zip) and extract it.
+3. In that folder run `npm start`.
+4. Open `http://127.0.0.1:8787` in your browser, create a work and start writing.
+
+Your database is local: `data/writing-room.sqlite` inside the source-run folder by default. The Windows setup stores its database separately at `%LOCALAPPDATA%\Writing Room\data` so updates preserve it. Stop the app normally before copying the entire `data` directory as a backup. Do not expose the local server to the Internet. No automatic cloud synchronization, external AI API, or shared account is included. See the language guides above for more details.
+
+## Feedback and contact｜使用問題與合作
+
+Please use [GitHub Issues](https://github.com/yszwf69rmc-blip/writing-room/issues) for questions, suggestions or reproducible bugs. Do not paste manuscripts, credentials or private personal information into public issues.
+
+## Development and permissions
+
+`npm test` builds the app and runs its local isolation tests using fictional test data. A trusted local review tool can optionally use a high-entropy `WRITING_ROOM_REVIEW_TOKEN`; without that token, review endpoints deny access. Never commit or share the token. Public source visibility is not a license for commercial reuse or redistribution; no license has been specified yet.
