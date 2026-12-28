@@ -15,3 +15,21 @@ Installez Node.js 22.13 ou une version ultérieure, extrayez l'archive du code s
 5. Attendez la fin de l'enregistrement. À votre retour, accédez à la dernière mise à jour ou changez d'œuvre. Les brouillons, les notes et les versions restent indépendants.
 
 La version publique n'inclut ni Dot, ni IA intégrée, ni reconnaissance vocale, ni synchronisation entre appareils. La base de données par défaut est locale, à l'emplacement `data/writing-room.sqlite`. Arrêtez l'application avant de sauvegarder l'intégralité du dossier `data`. N'exposez jamais la base de données. Envoyez vos questions et vos signalements d'erreur via [Issues](https://github.com/yszwf69rmc-blip/writing-room/issues), sans information privée.
+
+## Thèmes d’apparence
+
+Sept thèmes sont disponibles (le dernier est celui par défaut) :
+
+- Rétro japonais
+- Violet et jaune
+- Invention à contre-jour
+- Noir, blanc et gris
+- Noir et gris de minuit
+- Macaron
+- **Cour du vent**
+
+Le thème sélectionné est conservé s’il reste disponible. Les thèmes retirés sont remplacés par Cour du vent. Les manuscrits, notes, versions et autres préférences restent inchangés.
+
+## Largeur de lecture sur ordinateur
+
+L’espace de travail s’agrandit avec la fenêtre. La barre de lecture propose Large (par défaut) ou Confortable ; la préférence est enregistrée par œuvre. L’interface mobile ne change pas.

@@ -15,3 +15,21 @@ Instal Node.js 22.13 atau versi yang lebih baru, ekstrak paket kode sumber, jala
 5. Tunggu hingga proses penyimpanan selesai. Saat kembali, lompat ke pembaruan terbaru atau beralih ke karya lain. Draf, catatan, dan versi masing-masing karya tetap terpisah.
 
 Versi publik tidak menyertakan Dot, AI bawaan, pengenalan suara, atau sinkronisasi antarperangkat. Basis data bawaan disimpan secara lokal di `data/writing-room.sqlite`. Hentikan aplikasi sebelum mencadangkan seluruh folder `data`. Jangan pernah mengekspos basis data tersebut. Kirim pertanyaan dan laporan bug ke [Issues](https://github.com/yszwf69rmc-blip/writing-room/issues) tanpa menyertakan informasi pribadi.
+
+## Tema tampilan
+
+Tersedia tujuh tema (yang terakhir adalah bawaan):
+
+- Retro Jepang
+- Ungu dan Kuning
+- Penemuan Cahaya Belakang
+- Hitam, Putih, dan Abu-abu
+- Hitam dan Abu Tengah Malam
+- Macaron
+- **Halaman Angin**
+
+Tema yang pernah dipilih tetap digunakan jika masih tersedia. Tema yang dihapus beralih ke Halaman Angin. Naskah, catatan, versi, dan preferensi lain tidak berubah.
+
+## Lebar baca desktop
+
+Ruang kerja desktop meluas mengikuti jendela. Bilah baca menawarkan Lebar (bawaan) atau Nyaman; preferensi disimpan per karya. Tata letak seluler tidak berubah.

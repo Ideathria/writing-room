@@ -15,3 +15,21 @@ Instale o Node.js 22.13 ou posterior, extraia o pacote de código-fonte, execute
 5. Aguarde a conclusão do salvamento. Ao retornar, vá até a atualização mais recente ou mude para outra obra. Rascunhos, notas e versões permanecem independentes.
 
 A versão pública não inclui Dot, IA integrada, reconhecimento de voz ou sincronização entre dispositivos. O banco de dados padrão é local e está em `data/writing-room.sqlite`. Encerre o aplicativo antes de fazer uma cópia de segurança de toda a pasta `data`. Nunca exponha o banco de dados. Envie dúvidas e relatos de erros em [Issues](https://github.com/yszwf69rmc-blip/writing-room/issues), sem informações privadas.
+
+## Temas de aparência
+
+Há sete temas disponíveis (o último é o padrão):
+
+- Retrô japonês
+- Roxo e amarelo
+- Invenção em contraluz
+- Preto, branco e cinza
+- Preto e cinza da meia-noite
+- Macaron
+- **Pátio do vento**
+
+O tema selecionado anteriormente é mantido se ainda estiver disponível. Temas removidos passam a usar Pátio do vento. Manuscritos, notas, versões e outras preferências não mudam.
+
+## Largura de leitura no computador
+
+O espaço de trabalho cresce com a janela. A barra de leitura oferece Amplo (padrão) ou Confortável; a preferência é salva por obra e o layout móvel não muda.

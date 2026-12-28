@@ -15,3 +15,21 @@ Install Node.js 22.13 or later, extract the source package, run `npm start` in i
 5. Wait for saving to finish. Jump to the latest update when you return, or switch to another work. Drafts, notes and versions remain independent.
 
 The public version does not include Dot, built-in AI, speech recognition or cross-device synchronization. The default database is local at `data/writing-room.sqlite`; stop the app before backing up the entire `data` folder. Never expose the database. Send questions and bugs to [Issues](https://github.com/yszwf69rmc-blip/writing-room/issues), without private information.
+
+## Appearance themes
+
+Seven themes are available (the last is the default):
+
+- Japanese Retro
+- Purple & Yellow
+- Backlight Invention
+- Black, White & Gray
+- Midnight Black & Gray
+- Macaron
+- **Wind Courtyard**
+
+A previously selected theme remains active if it is still available. Removed themes fall back to Wind Courtyard. Manuscripts, notes, versions and other preferences are unaffected.
+
+## Desktop reading width
+
+The desktop workspace grows with the window. The reading toolbar offers Wide (default) or Comfortable width, remembered per work; mobile layout is unchanged.

@@ -2,6 +2,8 @@
 
 **A revision-first writing workspace for long-form fiction.**
 
+**Current preview: v0.2.1-preview**
+
 專為長篇創作者打造的私人寫作工作台：在同一個地方寫作、整理設定、與 AI 討論、逐段審稿，再由作者決定什麼才成為正文。
 
 [English guide](GUIDE.en.md) · [繁體中文](GUIDE.zh-TW.md) · [简体中文](GUIDE.zh-CN.md) · [日本語](GUIDE.ja.md) · [한국어](GUIDE.ko.md) · [Español](GUIDE.es.md) · [Français](GUIDE.fr.md) · [Português](GUIDE.pt.md) · [Русский](GUIDE.ru.md) · [हिन्दी](GUIDE.hi.md) · [বাংলা](GUIDE.bn.md) · [العربية](GUIDE.ar.md) · [اردو](GUIDE.ur.md) · [Bahasa Indonesia](GUIDE.id.md)
@@ -23,7 +25,24 @@ An author wanted to stay immersed in a novel, not keep copying text into AI chat
 - **Review without breaking the story.** Read the revised text continuously; expand older wording only when you need to compare it. Pending chapter indicators and individual confirmations help you find unfinished revisions.
 - **Navigate precisely.** Chapter and paragraph numbers, search, chapter folding, latest-update jump, and reading-position preservation.
 - **International UI.** 14 language choices, including right-to-left Arabic and Urdu. Some less common advanced dynamic messages still fall back to English. Chapter headings recognize common numbered formats across languages. Language changes never translate or modify your manuscript.
-- **Keep control.** Author approval, conflict protection, backup snapshots and TXT export. Twelve appearance themes and adjustable reading typography.
+- **Keep control.** Author approval, conflict protection, backup snapshots and TXT export. Seven appearance themes and adjustable reading typography. Wind Courtyard is the default.
+
+## Appearance themes｜外觀主題
+
+- Japanese Retro · Purple & Yellow · Backlight Invention · Black, White & Gray · Midnight Black & Gray · Macaron · **Wind Courtyard (default)**.
+- 日系復古、紫黃、逆光發明、黑白灰、深夜黑灰、馬卡龍、**風之中庭（預設）**。
+
+Theme names are localized for all 14 interface languages. An existing valid theme selection is retained; retired themes automatically fall back to Wind Courtyard without changing manuscripts, notes, versions or other preferences.
+
+既有主題若仍可用就維持原本選擇；已移除的主題會改用風之中庭，不更改稿件、筆記、版本或其他偏好設定。
+
+[Changelog / 版本紀錄](CHANGELOG.md)
+
+## Desktop reading width｜桌面閱讀寬度
+
+The desktop workspace now grows with the window. The reading toolbar offers **Wide (default)** or **Comfortable** line length; each work remembers its choice. The header remains fixed and mobile keeps its responsive layout.
+
+桌面工作台跟隨視窗寬度；固定閱讀工具列可切換**寬版（預設）／舒適版**，設定按作品保存。頂欄固定，手機配置不變。
 
 ## The real author–AI workflow｜作者與 AI 如何共同修稿
 
@@ -41,7 +60,7 @@ The following example is fictional. It demonstrates a workflow used with a priva
 ## Windows quick setup｜Windows 快速安裝
 
 - Download [Windows online setup](writing-room-windows-setup-online.zip), extract it and double-click the setup script. If a compatible Node.js runtime is missing, it will ask before downloading the verified official runtime.
-- The [offline Windows x64 package](https://github.com/yszwf69rmc-blip/writing-room/releases) is intended to include the official runtime, without separate Node installation.
+- The [offline Windows x64 package](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.2.1-preview/writing-room-windows-setup-offline-x64.zip) includes the official runtime, without separate Node installation.
 - The setup scripts and package/backend smoke tests have passed; native Windows installation acceptance is still pending. This is a ZIP-based setup, not a signed EXE or MSI. No administrative privileges or automatic system startup are intended.
 
 安裝包可雙擊啟動安裝，不必另外手動下載 Node；離線 x64 版內含官方執行環境。已通過打包與本機後端測試，Windows 原生安裝流程仍待實機驗收。
