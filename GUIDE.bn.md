@@ -14,7 +14,7 @@ Node.js 22.13 বা তার পরের সংস্করণ ইনস্�
 4. নতুন লেখাটি তার মূল অবস্থানেই পড়ুন। প্রয়োজনে আগের লেখা খুলে তুলনা করুন এবং যেখানে এখনও সমস্যা আছে, সেখানে মন্তব্য যোগ করুন। টিক চিহ্ন দিয়ে প্রস্তাবিত অনুচ্ছেদগুলি আলাদা আলাদা অনুমোদন করুন; বাকি প্রস্তাবগুলি অপেক্ষমাণ রাখুন।
 5. সংরক্ষণ শেষ হওয়া পর্যন্ত অপেক্ষা করুন। ফিরে এলে সর্বশেষ আপডেটে যান অথবা অন্য রচনায় কাজ শুরু করুন। খসড়া, নোট ও সংস্করণগুলি আলাদা থাকে।
 
-সর্বজনীন সংস্করণে Dot, অন্তর্নির্মিত AI, কথাবলার শব্দ শনাক্ত করার সুবিধা বা একাধিক ডিভাইসের মধ্যে সিঙ্ক নেই। ডিফল্ট ডেটাবেসটি স্থানীয়ভাবে `data/writing-room.sqlite`-এ থাকে। পুরো `data` ফোল্ডারের ব্যাকআপ নেওয়ার আগে অ্যাপটি বন্ধ করুন। ডেটাবেস কখনও প্রকাশ করবেন না। ব্যক্তিগত তথ্য ছাড়া প্রশ্ন ও ত্রুটির বিবরণ [Issues](https://github.com/yszwf69rmc-blip/writing-room/issues)-এ পাঠান।
+সর্বজনীন সংস্করণে Dot, অন্তর্নির্মিত AI, কথাবলার শব্দ শনাক্ত করার সুবিধা বা একাধিক ডিভাইসের মধ্যে সিঙ্ক নেই। ডিফল্ট ডেটাবেসটি স্থানীয়ভাবে `data/writing-room.sqlite`-এ থাকে। পুরো `data` ফোল্ডারের ব্যাকআপ নেওয়ার আগে অ্যাপটি বন্ধ করুন। ডেটাবেস কখনও প্রকাশ করবেন না। ব্যক্তিগত তথ্য ছাড়া প্রশ্ন ও ত্রুটির বিবরণ [Issues](https://github.com/Ideathria/writing-room/issues)-এ পাঠান।
 
 ## চেহারার থিম
 
@@ -44,6 +44,6 @@ Node.js 22.13 বা তার পরের সংস্করণ ইনস্�
 
 ## Windows সেটআপ
 
-[অনলাইন সেটআপ ZIP](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [অফলাইন x64 ZIP](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
+[অনলাইন সেটআপ ZIP](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [অফলাইন x64 ZIP](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
 
 ZIP খুলে `Install.cmd` ডাবল-ক্লিক করুন। অফলাইন প্যাকেজে অফিসিয়াল রানটাইম আছে; অনলাইন সেটআপ প্রয়োজন হলে ডাউনলোডের আগে অনুমতি চায়। এটি ZIP-ভিত্তিক প্রিভিউ, স্বাক্ষরিত EXE/MSI নয়; আসল Windows ডিভাইসে ইনস্টলেশন যাচাই এখনো বাকি।

@@ -14,7 +14,7 @@
 4. 在原位置阅读最新文字。如需比较，可展开旧文；仍有问题的地方可以添加批注。点击勾选按钮逐段确认候选稿，其他建议保持待确认。
 5. 等待保存完成。再次打开时跳转到最近更新的位置，或切换到另一部作品。草稿、笔记和版本彼此独立。
 
-公开版本不包含 Dot、内置 AI、语音识别或跨设备同步。默认数据库位于本地 `data/writing-room.sqlite`。备份整个 `data` 文件夹前，请先退出应用。切勿公开数据库。请通过 [Issues](https://github.com/yszwf69rmc-blip/writing-room/issues) 反馈问题或错误，不要包含任何私人信息。
+公开版本不包含 Dot、内置 AI、语音识别或跨设备同步。默认数据库位于本地 `data/writing-room.sqlite`。备份整个 `data` 文件夹前，请先退出应用。切勿公开数据库。请通过 [Issues](https://github.com/Ideathria/writing-room/issues) 反馈问题或错误，不要包含任何私人信息。
 
 ## 外观主题
 
@@ -44,6 +44,6 @@
 
 ## Windows 安装
 
-[在线安装包](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [离线 x64 安装包](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
+[在线安装包](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [离线 x64 安装包](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
 
 解压后双击 `Install.cmd`；离线 x64 版包含官方运行环境，在线版缺少兼容环境时先询问再下载。这是 ZIP 安装预览，并非签名 EXE/MSI；Windows 实机安装验收尚未完成。

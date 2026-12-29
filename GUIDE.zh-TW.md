@@ -14,7 +14,7 @@
 4. 閱讀新版原位文字；必要時展開舊版本對照。仍不滿意便加註解。確認無誤的候選段落可逐一按勾，其他保留待確認。
 5. 待儲存完成，回到小說。下次用「最新更新」定位，亦可切換至另一本作品，各自的筆記、版本與內容不混用。
 
-公開版不內建 Dot、AI 服務、語音辨識或跨裝置同步。資料預設在本機 `data/writing-room.sqlite`；關閉程式後備份整個 `data` 資料夾，勿公開資料庫。意見回饋：[Issues](https://github.com/yszwf69rmc-blip/writing-room/issues)，勿張貼私人資料。
+公開版不內建 Dot、AI 服務、語音辨識或跨裝置同步。資料預設在本機 `data/writing-room.sqlite`；關閉程式後備份整個 `data` 資料夾，勿公開資料庫。意見回饋：[Issues](https://github.com/Ideathria/writing-room/issues)，勿張貼私人資料。
 
 ## 外觀主題
 
@@ -44,6 +44,6 @@
 
 ## Windows 安裝
 
-[線上安裝包](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [離線 x64 安裝包](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
+[線上安裝包](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [離線 x64 安裝包](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
 
 解壓縮後雙擊 `Install.cmd`；離線 x64 版包含官方執行環境，線上版缺少相容環境時會先詢問再下載。此為 ZIP 安裝預覽，並非簽章 EXE/MSI；Windows 實機安裝驗收仍待完成。

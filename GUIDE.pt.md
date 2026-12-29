@@ -14,7 +14,7 @@ Instale o Node.js 22.13 ou posterior, extraia o pacote de código-fonte, execute
 4. Leia o texto mais recente em sua posição original. Se necessário, expanda o texto anterior para compará-lo e anote o que ainda precisa ser corrigido. Aprove cada parágrafo proposto com a marca de verificação e deixe os demais pendentes.
 5. Aguarde a conclusão do salvamento. Ao retornar, vá até a atualização mais recente ou mude para outra obra. Rascunhos, notas e versões permanecem independentes.
 
-A versão pública não inclui Dot, IA integrada, reconhecimento de voz ou sincronização entre dispositivos. O banco de dados padrão é local e está em `data/writing-room.sqlite`. Encerre o aplicativo antes de fazer uma cópia de segurança de toda a pasta `data`. Nunca exponha o banco de dados. Envie dúvidas e relatos de erros em [Issues](https://github.com/yszwf69rmc-blip/writing-room/issues), sem informações privadas.
+A versão pública não inclui Dot, IA integrada, reconhecimento de voz ou sincronização entre dispositivos. O banco de dados padrão é local e está em `data/writing-room.sqlite`. Encerre o aplicativo antes de fazer uma cópia de segurança de toda a pasta `data`. Nunca exponha o banco de dados. Envie dúvidas e relatos de erros em [Issues](https://github.com/Ideathria/writing-room/issues), sem informações privadas.
 
 ## Temas de aparência
 
@@ -44,6 +44,6 @@ O espaço de trabalho cresce com a janela. A barra de leitura oferece Amplo (pad
 
 ## Instalação no Windows
 
-[ZIP de instalação online](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [ZIP offline x64](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
+[ZIP de instalação online](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [ZIP offline x64](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
 
 Extraia o ZIP e clique duas vezes em `Install.cmd`. A versão offline inclui o ambiente de execução oficial; a online pede confirmação antes de baixá-lo se estiver ausente. É uma prévia em ZIP, não um EXE/MSI assinado; a instalação nativa no Windows ainda precisa ser validada.

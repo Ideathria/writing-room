@@ -14,7 +14,7 @@ Node.js 22.13 이상을 설치하고 소스 패키지의 압축을 풉니다. �
 4. 최신 문장을 원래 위치에서 읽습니다. 필요하면 이전 문장을 펼쳐 비교하고 아직 문제가 있는 곳에 주석을 남깁니다. 체크 표시로 문단별 수정안을 승인하고 나머지는 대기 상태로 둡니다.
 5. 저장이 완료될 때까지 기다립니다. 다시 돌아오면 최신 업데이트 위치로 이동하거나 다른 작품으로 전환합니다. 초고, 메모, 버전은 작품마다 독립적으로 유지됩니다.
 
-공개 버전에는 Dot, 내장 AI, 음성 인식 또는 기기 간 동기화 기능이 포함되어 있지 않습니다. 기본 데이터베이스는 로컬의 `data/writing-room.sqlite`에 있습니다. `data` 폴더 전체를 백업하기 전에 앱을 종료하세요. 데이터베이스를 외부에 공개하지 마세요. 문의와 버그 제보는 개인정보를 포함하지 말고 [Issues](https://github.com/yszwf69rmc-blip/writing-room/issues)에 남겨 주세요.
+공개 버전에는 Dot, 내장 AI, 음성 인식 또는 기기 간 동기화 기능이 포함되어 있지 않습니다. 기본 데이터베이스는 로컬의 `data/writing-room.sqlite`에 있습니다. `data` 폴더 전체를 백업하기 전에 앱을 종료하세요. 데이터베이스를 외부에 공개하지 마세요. 문의와 버그 제보는 개인정보를 포함하지 말고 [Issues](https://github.com/Ideathria/writing-room/issues)에 남겨 주세요.
 
 ## 외관 테마
 
@@ -44,6 +44,6 @@ Node.js 22.13 이상을 설치하고 소스 패키지의 압축을 풉니다. �
 
 ## Windows 설치
 
-[온라인 설치 ZIP](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [오프라인 x64 설치 ZIP](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
+[온라인 설치 ZIP](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [오프라인 x64 설치 ZIP](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
 
 압축을 해제한 후 `Install.cmd`를 두 번 클릭하세요. 오프라인 x64 패키지에는 공식 런타임이 포함되며 온라인 설치는 필요 시 확인 후 내려받습니다. 서명된 EXE/MSI가 아닌 ZIP 미리보기 버전이며 Windows 실제 기기 설치 검증은 아직 완료되지 않았습니다.

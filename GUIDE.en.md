@@ -14,7 +14,7 @@ Install Node.js 22.13 or later, extract the source package, run `npm start` in i
 4. Read the latest wording in place. Expand the old wording for comparison if needed; annotate anything still wrong. Approve individual candidate paragraphs with the check mark; leave others pending.
 5. Wait for saving to finish. Jump to the latest update when you return, or switch to another work. Drafts, notes and versions remain independent.
 
-The public version does not include Dot, built-in AI, speech recognition or cross-device synchronization. The default database is local at `data/writing-room.sqlite`; stop the app before backing up the entire `data` folder. Never expose the database. Send questions and bugs to [Issues](https://github.com/yszwf69rmc-blip/writing-room/issues), without private information.
+The public version does not include Dot, built-in AI, speech recognition or cross-device synchronization. The default database is local at `data/writing-room.sqlite`; stop the app before backing up the entire `data` folder. Never expose the database. Send questions and bugs to [Issues](https://github.com/Ideathria/writing-room/issues), without private information.
 
 ## Appearance themes
 
@@ -44,6 +44,6 @@ The desktop workspace grows with the window. The reading toolbar offers Wide (de
 
 ## Windows setup
 
-[Online setup ZIP](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [Offline x64 setup ZIP](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
+[Online setup ZIP](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [Offline x64 setup ZIP](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
 
 Extract the ZIP and double-click `Install.cmd`. The offline x64 package includes the official runtime; the online setup asks before downloading it if missing. This is a ZIP-based preview, not a signed EXE/MSI; native Windows installation acceptance remains pending.

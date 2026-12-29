@@ -14,7 +14,7 @@ Node.js 22.13 以降をインストールし、ソースパッケージを展開
 4. 最新の文章を元の位置で読みます。必要なら旧文を展開して比較し、問題が残る箇所には注釈を付けます。チェックマークで修正案を段落ごとに承認し、それ以外は承認待ちのままにします。
 5. 保存が完了するまで待ちます。再開時は最新の更新箇所に移動するか、別の作品に切り替えます。下書き、ノート、バージョンは作品ごとに独立しています。
 
-公開版には Dot、内蔵 AI、音声認識、端末間の同期機能は含まれていません。既定のデータベースはローカルの `data/writing-room.sqlite` です。`data` フォルダー全体をバックアップする前にアプリを終了してください。データベースを外部に公開しないでください。質問や不具合は、個人情報を含めずに [Issues](https://github.com/yszwf69rmc-blip/writing-room/issues) へお寄せください。
+公開版には Dot、内蔵 AI、音声認識、端末間の同期機能は含まれていません。既定のデータベースはローカルの `data/writing-room.sqlite` です。`data` フォルダー全体をバックアップする前にアプリを終了してください。データベースを外部に公開しないでください。質問や不具合は、個人情報を含めずに [Issues](https://github.com/Ideathria/writing-room/issues) へお寄せください。
 
 ## 外観テーマ
 
@@ -44,6 +44,6 @@ Node.js 22.13 以降をインストールし、ソースパッケージを展開
 
 ## Windows のセットアップ
 
-[オンライン版 ZIP](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [オフライン x64 版 ZIP](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
+[オンライン版 ZIP](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [オフライン x64 版 ZIP](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
 
 展開後、`Install.cmd` をダブルクリックしてください。オフライン版は公式ランタイムを同梱し、オンライン版は必要時に確認してから取得します。署名済みEXE/MSIではなくZIP形式のプレビューで、Windows実機でのインストール確認は未完了です。

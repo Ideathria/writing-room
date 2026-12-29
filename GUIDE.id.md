@@ -14,7 +14,7 @@ Instal Node.js 22.13 atau versi yang lebih baru, ekstrak paket kode sumber, jala
 4. Baca versi terbaru teks di posisi aslinya. Jika perlu, tampilkan teks lama untuk membandingkan dan beri anotasi pada bagian yang masih perlu diperbaiki. Setujui setiap paragraf usulan secara terpisah dengan tanda centang; biarkan yang lain menunggu persetujuan.
 5. Tunggu hingga proses penyimpanan selesai. Saat kembali, lompat ke pembaruan terbaru atau beralih ke karya lain. Draf, catatan, dan versi masing-masing karya tetap terpisah.
 
-Versi publik tidak menyertakan Dot, AI bawaan, pengenalan suara, atau sinkronisasi antarperangkat. Basis data bawaan disimpan secara lokal di `data/writing-room.sqlite`. Hentikan aplikasi sebelum mencadangkan seluruh folder `data`. Jangan pernah mengekspos basis data tersebut. Kirim pertanyaan dan laporan bug ke [Issues](https://github.com/yszwf69rmc-blip/writing-room/issues) tanpa menyertakan informasi pribadi.
+Versi publik tidak menyertakan Dot, AI bawaan, pengenalan suara, atau sinkronisasi antarperangkat. Basis data bawaan disimpan secara lokal di `data/writing-room.sqlite`. Hentikan aplikasi sebelum mencadangkan seluruh folder `data`. Jangan pernah mengekspos basis data tersebut. Kirim pertanyaan dan laporan bug ke [Issues](https://github.com/Ideathria/writing-room/issues) tanpa menyertakan informasi pribadi.
 
 ## Tema tampilan
 
@@ -44,6 +44,6 @@ Ruang kerja desktop meluas mengikuti jendela. Bilah baca menawarkan Lebar (bawaa
 
 ## Instalasi Windows
 
-[ZIP instalasi daring](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [ZIP luring x64](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
+[ZIP instalasi daring](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [ZIP luring x64](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
 
 Ekstrak ZIP dan klik ganda `Install.cmd`. Paket luring mencakup runtime resmi; versi daring meminta persetujuan sebelum mengunduhnya jika belum tersedia. Ini pratinjau berbasis ZIP, bukan EXE/MSI bertanda tangan; pemasangan langsung pada Windows masih perlu divalidasi.

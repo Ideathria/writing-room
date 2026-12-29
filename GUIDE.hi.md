@@ -14,7 +14,7 @@ Node.js 22.13 या उससे नया संस्करण इंस्�
 4. नया पाठ मूल स्थान पर पढ़ें। ज़रूरत होने पर पुराने पाठ को खोलकर तुलना करें और जो अभी भी ठीक नहीं है, उस पर टिप्पणी करें। सही लगे प्रस्तावित अनुच्छेदों को एक-एक करके चेकमार्क से मंज़ूर करें और अन्य को लंबित रखें।
 5. सेव होने की प्रक्रिया पूरी होने का इंतज़ार करें। वापस आने पर नवीनतम अपडेट पर जाएँ या दूसरी रचना पर काम करें। ड्राफ़्ट, नोट्स और संस्करण अलग-अलग रहते हैं।
 
-सार्वजनिक संस्करण में Dot, अंतर्निहित AI, वाक् पहचान या अलग-अलग डिवाइसों के बीच सिंक की सुविधा शामिल नहीं है। डिफ़ॉल्ट डेटाबेस स्थानीय रूप से `data/writing-room.sqlite` पर है। पूरे `data` फ़ोल्डर का बैकअप लेने से पहले ऐप बंद करें। डेटाबेस कभी सार्वजनिक न करें। सवाल और बग की जानकारी [Issues](https://github.com/yszwf69rmc-blip/writing-room/issues) पर भेजें और उसमें निजी जानकारी शामिल न करें।
+सार्वजनिक संस्करण में Dot, अंतर्निहित AI, वाक् पहचान या अलग-अलग डिवाइसों के बीच सिंक की सुविधा शामिल नहीं है। डिफ़ॉल्ट डेटाबेस स्थानीय रूप से `data/writing-room.sqlite` पर है। पूरे `data` फ़ोल्डर का बैकअप लेने से पहले ऐप बंद करें। डेटाबेस कभी सार्वजनिक न करें। सवाल और बग की जानकारी [Issues](https://github.com/Ideathria/writing-room/issues) पर भेजें और उसमें निजी जानकारी शामिल न करें।
 
 ## दिखावट थीम
 
@@ -44,6 +44,6 @@ Node.js 22.13 या उससे नया संस्करण इंस्�
 
 ## Windows सेटअप
 
-[ऑनलाइन सेटअप ZIP](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [ऑफ़लाइन x64 ZIP](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
+[ऑनलाइन सेटअप ZIP](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [ऑफ़लाइन x64 ZIP](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
 
 ZIP निकालकर `Install.cmd` पर डबल-क्लिक करें। ऑफ़लाइन पैकेज में आधिकारिक रनटाइम मौजूद है; ऑनलाइन सेटअप उसके न होने पर डाउनलोड से पहले पूछता है। यह ZIP-आधारित पूर्वावलोकन है, हस्ताक्षरित EXE/MSI नहीं; वास्तविक Windows पर स्थापना सत्यापन अभी लंबित है।

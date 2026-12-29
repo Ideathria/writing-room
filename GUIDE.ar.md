@@ -14,7 +14,7 @@
 4. اقرأ أحدث صياغة في موضعها الأصلي. اعرض الصياغة القديمة للمقارنة عند الحاجة، وأضف تعليقات على ما لا يزال بحاجة إلى تصحيح. وافق على الفقرات المقترحة كلٌّ على حدة باستخدام علامة الصح، واترك البقية قيد المراجعة.
 5. انتظر حتى يكتمل الحفظ. عند العودة، انتقل إلى آخر تحديث أو إلى عمل أدبي آخر. تظل المسودات والملاحظات والإصدارات مستقلة.
 
-لا تتضمن النسخة العامة Dot أو ذكاءً اصطناعياً مدمجاً أو تقنية التعرف على الكلام أو المزامنة بين الأجهزة. توجد قاعدة البيانات الافتراضية محلياً في `data/writing-room.sqlite`. أوقف التطبيق قبل إنشاء نسخة احتياطية من مجلد `data` بالكامل. لا تكشف قاعدة البيانات للآخرين أبداً. أرسل الأسئلة وبلاغات الأخطاء إلى [Issues](https://github.com/yszwf69rmc-blip/writing-room/issues) دون تضمين أي معلومات خاصة.
+لا تتضمن النسخة العامة Dot أو ذكاءً اصطناعياً مدمجاً أو تقنية التعرف على الكلام أو المزامنة بين الأجهزة. توجد قاعدة البيانات الافتراضية محلياً في `data/writing-room.sqlite`. أوقف التطبيق قبل إنشاء نسخة احتياطية من مجلد `data` بالكامل. لا تكشف قاعدة البيانات للآخرين أبداً. أرسل الأسئلة وبلاغات الأخطاء إلى [Issues](https://github.com/Ideathria/writing-room/issues) دون تضمين أي معلومات خاصة.
 
 ## سمات المظهر
 
@@ -44,6 +44,6 @@
 
 ## إعداد Windows
 
-[ملف ZIP للتثبيت عبر الإنترنت](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [ملف ZIP ‏x64 دون إنترنت](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
+[ملف ZIP للتثبيت عبر الإنترنت](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [ملف ZIP ‏x64 دون إنترنت](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
 
 استخرج ZIP ثم انقر مرتين على `Install.cmd`. تتضمن حزمة x64 دون إنترنت بيئة التشغيل الرسمية؛ يطلب المثبت عبر الإنترنت التأكيد قبل تنزيلها عند الحاجة. هذه معاينة بصيغة ZIP وليست EXE/MSI موقعة؛ لم يكتمل اختبار التثبيت الأصلي على جهاز Windows بعد.

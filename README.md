@@ -75,18 +75,18 @@ The following example is fictional. It demonstrates a workflow used with a priva
 
 ## Windows quick setup｜Windows 快速安裝
 
-- Download [Windows online setup](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip), extract it and double-click `Install.cmd`. If a compatible Node.js runtime is missing, it will ask before downloading the verified official runtime.
-- The [offline Windows x64 package](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip) includes the official runtime, without separate Node installation.
+- Download [Windows online setup](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip), extract it and double-click `Install.cmd`. If a compatible Node.js runtime is missing, it will ask before downloading the verified official runtime.
+- The [offline Windows x64 package](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip) includes the official runtime, without separate Node installation.
 - Package/backend smoke tests are part of release validation; native Windows installation acceptance is still pending. This is a ZIP-based setup, not a signed EXE or MSI. No administrative privileges or automatic system startup are intended.
 
 解壓縮後雙擊 `Install.cmd`。線上版若缺少相容環境，會先詢問再下載官方執行環境；離線 x64 版內含官方執行環境。Windows 原生安裝流程仍待實機驗收。
 
-[Release downloads / 版本下載](https://github.com/yszwf69rmc-blip/writing-room/releases/tag/v0.3.0-preview) · [SHA256 checksums](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/SHA256SUMS.txt)
+[Release downloads / 版本下載](https://github.com/Ideathria/writing-room/releases/tag/v0.3.0-preview) · [SHA256 checksums](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/SHA256SUMS.txt)
 
 ## Get started｜手動啟動（各作業系統）
 
 1. Install [Node.js](https://nodejs.org/) 22.13 or newer (24 LTS recommended).
-2. Download [writing-room-source.zip](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-source.zip) and extract it.
+2. Download [writing-room-source.zip](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-source.zip) and extract it.
 3. In that folder run `npm start`.
 4. Open `http://127.0.0.1:8787` in your browser, follow the first-time setup, then create or import a work.
 
@@ -94,7 +94,7 @@ Your database is local: `data/writing-room.sqlite` inside the source-run folder 
 
 ## Feedback and contact｜使用問題與合作
 
-Please use [GitHub Issues](https://github.com/yszwf69rmc-blip/writing-room/issues) for questions, suggestions or reproducible bugs. Do not paste manuscripts, credentials or private personal information into public issues.
+Please use [GitHub Issues](https://github.com/Ideathria/writing-room/issues) for questions, suggestions or reproducible bugs. Do not paste manuscripts, credentials or private personal information into public issues.
 
 ## Development and permissions
 

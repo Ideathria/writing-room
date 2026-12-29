@@ -14,7 +14,7 @@ Installez Node.js 22.13 ou une version ultérieure, extrayez l'archive du code s
 4. Lisez le texte le plus récent à son emplacement d'origine. Dépliez l'ancien texte pour le comparer si nécessaire et annotez ce qui pose encore problème. Validez chaque paragraphe proposé à l'aide de la coche ; laissez les autres en attente.
 5. Attendez la fin de l'enregistrement. À votre retour, accédez à la dernière mise à jour ou changez d'œuvre. Les brouillons, les notes et les versions restent indépendants.
 
-La version publique n'inclut ni Dot, ni IA intégrée, ni reconnaissance vocale, ni synchronisation entre appareils. La base de données par défaut est locale, à l'emplacement `data/writing-room.sqlite`. Arrêtez l'application avant de sauvegarder l'intégralité du dossier `data`. N'exposez jamais la base de données. Envoyez vos questions et vos signalements d'erreur via [Issues](https://github.com/yszwf69rmc-blip/writing-room/issues), sans information privée.
+La version publique n'inclut ni Dot, ni IA intégrée, ni reconnaissance vocale, ni synchronisation entre appareils. La base de données par défaut est locale, à l'emplacement `data/writing-room.sqlite`. Arrêtez l'application avant de sauvegarder l'intégralité du dossier `data`. N'exposez jamais la base de données. Envoyez vos questions et vos signalements d'erreur via [Issues](https://github.com/Ideathria/writing-room/issues), sans information privée.
 
 ## Thèmes d’apparence
 
@@ -44,6 +44,6 @@ L’espace de travail s’agrandit avec la fenêtre. La barre de lecture propose
 
 ## Installation sous Windows
 
-[ZIP d'installation en ligne](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [ZIP hors connexion x64](https://github.com/yszwf69rmc-blip/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
+[ZIP d'installation en ligne](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-online.zip) · [ZIP hors connexion x64](https://github.com/Ideathria/writing-room/releases/download/v0.3.0-preview/writing-room-windows-setup-offline-x64.zip)
 
 Décompressez le ZIP puis double-cliquez sur `Install.cmd`. La version hors connexion comprend l'environnement d'exécution officiel ; la version en ligne demande confirmation avant de le télécharger s'il manque. Il s'agit d'un aperçu ZIP, pas d'un EXE/MSI signé ; l'installation native sous Windows reste à valider.
